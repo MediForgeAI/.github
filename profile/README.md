@@ -12,7 +12,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/phase-1-35E0CB?style=flat-square&labelColor=001C32" />
-  <img src="https://img.shields.io/badge/focus-respiratory%20%26%20chronic%20disease-35E0CB?style=flat-square&labelColor=001C32" />
   <img src="https://img.shields.io/badge/approach-classical%20ML-35E0CB?style=flat-square&labelColor=001C32" />
   <img src="https://img.shields.io/badge/run%20by-students-35E0CB?style=flat-square&labelColor=001C32" />
 </p>
@@ -39,9 +38,9 @@ Phase 1 is classical machine learning on structured medical datasets. We started
 
 | | Project | What it tries to predict | Stage |
 |:-:|---|---|---|
-| 🎗️ | **Lung Cancer Prediction** | Risk of lung cancer from patient factors | Researching |
-| 🌬️ | **COPD Prediction** | Presence of chronic obstructive pulmonary disease | Researching |
-| 😮‍💨 | **Asthma Severity Prediction** | How severe a patient's asthma is | Researching |
+| 🫀 | **Heart Disease Prediction** | Risk of heart disease from patient factors | Researching |
+| 🫁 | **Lung Cancer Prediction** | Risk of lung cancer from patient factors | Researching |
+| 🩸 | **Diabetes Prediction** | Whether a patient is likely to have or develop diabetes | Researching |
 
 <img src="https://raw.githubusercontent.com/MediForgeAI/.github/main/profile/divider.svg" width="100%" />
 
@@ -73,7 +72,9 @@ We start with the disease, not the dataset. Symptoms, risk factors, how it's act
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,numpy,pandas,sklearn,flask,fastapi,postgres,react,git,github,vscode" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logo=xgboost&logoColor=white" />
 </p>
 
 <p align="center">
